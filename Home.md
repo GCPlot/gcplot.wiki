@@ -1,1 +1,1 @@
-Welcome to the gcplot wiki!
+In this wiki various information is gathered about GCPlot project.
