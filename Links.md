@@ -27,3 +27,7 @@ https://www.howtoforge.com/high-availability-load-balancer-haproxy-heartbeat-deb
 http://docs.ansible.com/ansible/haproxy_module.html
 
 https://github.com/FloeDesignTechnologies/ansible-haproxy
+
+# Cassandra
+
+http://eax.me/cassandra/
