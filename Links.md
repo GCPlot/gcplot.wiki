@@ -31,3 +31,5 @@ https://github.com/FloeDesignTechnologies/ansible-haproxy
 # Cassandra
 
 http://eax.me/cassandra/
+
+http://stackoverflow.com/questions/23874160/new-cassandra-node-cant-gossip-with-seed
