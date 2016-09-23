@@ -11,4 +11,5 @@ Cassandra users:
 
 Graphite:
 
+graphite:Artdmser2288
 0.0.0.0:32771->80/tcp, 0.0.0.0:32772->2003/tcp, 0.0.0.0:32773->2004/tcp, 0.0.0.0:32774->7002/tcp
