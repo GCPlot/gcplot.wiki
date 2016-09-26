@@ -2,6 +2,8 @@
 
 http://unix.stackexchange.com/questions/3961/how-to-understand-whats-taking-up-space
 
+http://www.source-code.biz/snippets/java/javaDaemonTest.sh.txt
+
 # Ansible
 
 http://docs.ansible.com/ansible/playbooks_roles.html
