@@ -33,3 +33,7 @@ gcplotcom@gmail.com
 ```
 %*KmX_bh/Z:e7)u"
 ```
+
+## Yandex DNS (pdd.yandex.ru)
+art.dm.ser@yandex.ru
+5c78t3mc
