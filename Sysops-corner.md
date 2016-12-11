@@ -38,3 +38,9 @@ gcplotcom@gmail.com
 # Yandex DNS (pdd.yandex.ru)
 art.dm.ser@yandex.ru
 5c78t3mc
+
+# GoDaddy.com
+dmart288
+```
+%*KmX_bh/Z:e7)u"
+```
