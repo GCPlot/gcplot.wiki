@@ -15,6 +15,7 @@
 
 graphite:Artdmser2288
 
+Docker ports forwarding:
 0.0.0.0:32771->80/tcp, 0.0.0.0:32772->2003/tcp, 0.0.0.0:32773->2004/tcp, 0.0.0.0:32774->7002/tcp
 
 ## OrientDB
@@ -25,15 +26,15 @@ gcplot:tolpcg1384
 
 dmart28:admin:d9ea6904f8ef0817eabd2774ce87b3786cf1828197e143dbaf749e928570a08b
 
-## UI-Dev (ui-dev.gcplot.com)
+## UI (ui-dev.gcplot.com)
 Basic Auth: gcplot:5c78t3mc
 
-## Gmail
+# Gmail
 gcplotcom@gmail.com
 ```
 %*KmX_bh/Z:e7)u"
 ```
 
-## Yandex DNS (pdd.yandex.ru)
+# Yandex DNS (pdd.yandex.ru)
 art.dm.ser@yandex.ru
 5c78t3mc
