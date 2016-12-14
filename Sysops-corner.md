@@ -6,6 +6,10 @@
 # do-not-reply@gcplot.com
 %*KmX_bh/Z:e7)u"
 
+# Jenkins
+dmart28
+admin
+
 # sw-csd server
 
 ## Cassandra
