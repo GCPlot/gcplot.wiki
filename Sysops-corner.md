@@ -48,3 +48,7 @@ dmart288
 # Hetzner
 dmitrievar
 5c78t3mcA
+
+# Uptime Robot
+art.dm.ser@gmail.com
+5c78t3mcA
