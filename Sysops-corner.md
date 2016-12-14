@@ -1,3 +1,8 @@
+# JMX
+3331 - OrientDB
+3332 - Cassandra
+3333 - App
+
 # sw-csd server
 
 ## Cassandra
