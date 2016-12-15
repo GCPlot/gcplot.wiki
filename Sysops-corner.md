@@ -58,6 +58,8 @@ dmart288
 ```
 
 # Hetzner
+robot.your-server.de/server
+
 dmitrievar
 5c78t3mcA
 
