@@ -66,3 +66,7 @@ dmitrievar
 # Uptime Robot
 art.dm.ser@gmail.com
 5c78t3mcA
+
+# Tumblr
+dev@gcplot.com
+5c78t3mcA
