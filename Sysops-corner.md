@@ -70,3 +70,10 @@ art.dm.ser@gmail.com
 # Tumblr
 dev@gcplot.com
 5c78t3mcA
+
+# Twitter
+dev@gcplot.com
+5c78t3mcA
+
+# Facebook
+Ask @dmart28 for the account access
