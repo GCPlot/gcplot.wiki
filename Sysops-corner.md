@@ -32,7 +32,7 @@ Docker ports forwarding:
 
 ## OrientDB
 
-gcplot:tolpcg1384
+gcplot:tolpcg1384 / yPekDJyWLcexkJax55
 
 ## GCServer
 
