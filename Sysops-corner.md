@@ -77,3 +77,6 @@ dev@gcplot.com
 
 # Facebook
 Ask @dmart28 for the account access
+
+# Mailchimp
+artem@gcplot.com/dmart28 5c78t3mcA@
