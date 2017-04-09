@@ -89,3 +89,6 @@ dev@gcplot.com / yPekDJyWLcexkJax55
 # Gemfury (https://manage.fury.io/dashboard/gcplotdev/)
 gcplotdev
 dev@gcplot.com / yPekDJyWLcexkJax55
+
+Repo:
+https://apt.fury.io/gcplotdev/
