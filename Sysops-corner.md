@@ -80,3 +80,8 @@ Ask @dmart28 for the account access
 
 # Mailchimp
 artem@gcplot.com/dmart28 5c78t3mcA@
+
+# gitbook.com (docs.gcplot.com)
+@dmart28 GitHub account
+
+dev@gcplot.com / yPekDJyWLcexkJax55
