@@ -85,3 +85,7 @@ artem@gcplot.com/dmart28 5c78t3mcA@
 @dmart28 GitHub account
 
 dev@gcplot.com / yPekDJyWLcexkJax55
+
+# Gemfury (https://manage.fury.io/dashboard/gcplotdev/)
+gcplotdev
+dev@gcplot.com / yPekDJyWLcexkJax55
