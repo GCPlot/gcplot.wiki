@@ -92,3 +92,6 @@ dev@gcplot.com / yPekDJyWLcexkJax55
 
 Repo:
 https://apt.fury.io/gcplotdev/
+
+# Stripe
+dev.gcplot.com / yPekDJyWLcexkJax55
