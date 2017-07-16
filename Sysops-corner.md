@@ -95,3 +95,6 @@ https://apt.fury.io/gcplotdev/
 
 # Stripe
 dev.gcplot.com / yPekDJyWLcexkJax55
+
+# rush-analytics.ru
+reg@gcplot.com / yPekDJyWLcexkJax55
