@@ -25,12 +25,12 @@
   {
     "lineMode": "connected",
     "target": [
-      "alias(collectd.gs-eu-1_gcplot_com.disk-sda.disk_ops.read,\"Read 1\")",
-      "alias(collectd.gs-eu-1_gcplot_com.disk-sda.disk_ops.write,\"Write 1\")",
-      "alias(collectd.gs-eu-1_gcplot_com.disk-sdb.disk_ops.read,\"Read 2\")",
-      "alias(collectd.gs-eu-1_gcplot_com.disk-sdb.disk_ops.write,\"Write 2\")"
+      "alias(collectd.gs-eu-2_gcplot_com.disk-sda.disk_ops.read,\"Read 1\")",
+      "alias(collectd.gs-eu-2_gcplot_com.disk-sda.disk_ops.write,\"Write 1\")",
+      "alias(collectd.gs-eu-2_gcplot_com.disk-sdb.disk_ops.read,\"Read 2\")",
+      "alias(collectd.gs-eu-2_gcplot_com.disk-sdb.disk_ops.write,\"Write 2\")"
     ],
-    "title": "EU-1 Disk",
+    "title": "EU-2 Disk",
     "height": "492",
     "width": "973",
     "_salt": "1482432779.286"
@@ -38,8 +38,8 @@
   {
     "lineMode": "connected",
     "target": [
-      "alias(collectd.odb_gcplot_com.disk-sda.disk_ops.read,\"Read\")",
-      "alias(collectd.odb_gcplot_com.disk-sda.disk_ops.write,\"Write\")"
+      "alias(collectd.odb-2_gcplot_com.disk-sda.disk_ops.read,\"Read\")",
+      "alias(collectd.odb-2_gcplot_com.disk-sda.disk_ops.write,\"Write\")"
     ],
     "title": "ODB/CSD Disk",
     "height": "492",
@@ -73,11 +73,11 @@
   {
     "lineMode": "connected",
     "target": [
-      "alias(collectd.gs-eu-1_gcplot_com.load.load.shortterm,\"5m\")",
-      "alias(collectd.gs-eu-1_gcplot_com.load.load.midterm,\"10m\")",
-      "alias(collectd.gs-eu-1_gcplot_com.load.load.longterm,\"15m\")"
+      "alias(collectd.gs-eu-2_gcplot_com.load.load.shortterm,\"5m\")",
+      "alias(collectd.gs-eu-2_gcplot_com.load.load.midterm,\"10m\")",
+      "alias(collectd.gs-eu-2_gcplot_com.load.load.longterm,\"15m\")"
     ],
-    "title": "EU-1 Load",
+    "title": "EU-2 Load",
     "height": "492",
     "width": "973",
     "_salt": "1482432995.605"
@@ -85,9 +85,9 @@
   {
     "lineMode": "connected",
     "target": [
-      "alias(collectd.odb_gcplot_com.load.load.shortterm,\"5m\")",
-      "alias(collectd.odb_gcplot_com.load.load.midterm,\"10m\")",
-      "alias(collectd.odb_gcplot_com.load.load.longterm,\"15m\")"
+      "alias(collectd.odb-2_gcplot_com.load.load.shortterm,\"5m\")",
+      "alias(collectd.odb-2_gcplot_com.load.load.midterm,\"10m\")",
+      "alias(collectd.odb-2_gcplot_com.load.load.longterm,\"15m\")"
     ],
     "title": "ODB/CSD Load",
     "height": "492",
@@ -119,10 +119,10 @@
   {
     "lineMode": "connected",
     "target": [
-      "alias(collectd.gs-eu-1_gcplot_com.interface-eth0.if_packets.rx,\"Receive\")",
-      "alias(collectd.gs-eu-1_gcplot_com.interface-eth0.if_packets.tx,\"Transmit\")"
+      "alias(collectd.gs-eu-2_gcplot_com.interface-eth0.if_packets.rx,\"Receive\")",
+      "alias(collectd.gs-eu-2_gcplot_com.interface-eth0.if_packets.tx,\"Transmit\")"
     ],
-    "title": "EU-1 eth0",
+    "title": "EU-2 eth0",
     "height": "492",
     "width": "973",
     "_salt": "1482433197.475"
@@ -130,8 +130,8 @@
   {
     "lineMode": "connected",
     "target": [
-      "alias(collectd.odb_gcplot_com.interface-eth0.if_packets.rx,\"Receive\")",
-      "alias(collectd.odb_gcplot_com.interface-eth0.if_packets.tx,\"Transmit\")"
+      "alias(collectd.odb-2_gcplot_com.interface-eth0.if_packets.rx,\"Receive\")",
+      "alias(collectd.odb-2_gcplot_com.interface-eth0.if_packets.tx,\"Transmit\")"
     ],
     "title": "ODB/CSD eth0",
     "height": "492",
@@ -139,51 +139,63 @@
     "_salt": "1482433197.475"
   },
   {
-    "width": "586",
-    "height": "308",
     "target": [
-      "alias(gs-eu-1.gcplot.com.requests._user_confirm.count,\"Confirmed\")",
-      "alias(gs-eu-1.gcplot.com.mail.sent.count,\"Count\")"
+      "alias(gs-eu-2.gcplot.com.mail.error.count,\"Errors\")",
+      "alias(gs-eu-2.gcplot.com.requests._user_confirm.count,\"Confirmed\")",
+      "alias(gs-eu-2.gcplot.com.mail.sent.count,\"Count\")"
     ],
-    "_salt": "1485890116.983",
-    "title": "Sent Mail"
+    "title": "Sent Mail",
+    "height": "308",
+    "width": "586",
+    "_salt": "1485890116.983"
   },
   {
-    "width": "586",
-    "height": "308",
     "target": [
-      "alias(gs-eu-1.gcplot.com.requests._gc_jvm_log_process.count,\"Count\")"
+      "alias(gs-eu-2.gcplot.com.requests._gc_jvm_log_process.count,\"Count\")"
     ],
-    "_salt": "1485890203.415",
-    "title": "Log Files Processed"
+    "title": "Log Files Processed",
+    "height": "308",
+    "width": "586",
+    "_salt": "1485890203.415"
   },
   {
-    "width": "586",
-    "height": "308",
     "target": [
-      "alias(gs-eu-1.gcplot.com.requests._gc_jvm_log_process.errors.count,\"Count\")"
+      "alias(gs-eu-2.gcplot.com.requests._gc_jvm_log_process.errors.count,\"Count\")"
     ],
-    "_salt": "1485890242.965",
-    "title": "Log File Process - Errors"
+    "title": "Log File Process - Errors",
+    "height": "308",
+    "width": "586",
+    "_salt": "1485890242.965"
   },
   {
-    "width": "586",
-    "height": "308",
     "target": [
-      "alias(gs-eu-1.gcplot.com.requests._gc_jvm_events_full_sample_stream.count,\"Success\")",
-      "alias(gs-eu-1.gcplot.com.requests._gc_jvm_events_full_sample_stream.errors.count,\"Errors\")"
+      "alias(gs-eu-2.gcplot.com.requests._gc_jvm_events_full_sample_stream.count,\"Success\")",
+      "alias(gs-eu-2.gcplot.com.requests._gc_jvm_events_full_sample_stream.errors.count,\"Errors\")"
     ],
-    "_salt": "1487318671.275",
-    "title": "View Analyse"
+    "title": "View Analyse",
+    "height": "308",
+    "width": "586",
+    "_salt": "1487318671.275"
   },
   {
-    "width": "586",
-    "height": "308",
     "target": [
-      "alias(gs-eu-1.gcplot.com.requests._user_login.count,\"Count\")"
+      "alias(gs-eu-2.gcplot.com.requests._user_login.count,\"Count\")"
     ],
-    "_salt": "1487318939.611",
-    "title": "Log In"
+    "title": "Log In",
+    "height": "308",
+    "width": "586",
+    "_salt": "1487318939.611"
+  },
+  {
+    "target": [
+      "alias(gs-eu-2.gcplot.com.ProcessingWorker.processed.count,\"Processed\")",
+      "alias(gs-eu-2.gcplot.com.ProcessingWorker.tasks.count,\"Tasks\")",
+      "alias(gs-eu-2.gcplot.com.ProcessingWorker.processed.error.count,\"Errors\")"
+    ],
+    "title": "Realtime Connector Tasks",
+    "height": "520",
+    "width": "973",
+    "_salt": "1493357028.636"
   }
 ]
 ```
