@@ -14,8 +14,8 @@
   {
     "lineMode": "connected",
     "target": [
-      "alias(collectd.graphite_gcplot_com.disk-sda.disk_ops.read,\"Read\")",
-      "alias(collectd.graphite_gcplot_com.disk-sda.disk_ops.write,\"Write\")"
+      "alias(collectd.graph-3_gcplot_com.disk-sda.disk_ops.read,\"Read\")",
+      "alias(collectd.graph-3_gcplot_com.disk-sda.disk_ops.write,\"Write\")"
     ],
     "title": "Graphite Disk",
     "height": "492",
@@ -61,9 +61,9 @@
   {
     "lineMode": "connected",
     "target": [
-      "alias(collectd.graphite_gcplot_com.load.load.shortterm,\"5m\")",
-      "alias(collectd.graphite_gcplot_com.load.load.midterm,\"10m\")",
-      "alias(collectd.graphite_gcplot_com.load.load.longterm,\"15m\")"
+      "alias(collectd.graph-3_gcplot_com.load.load.shortterm,\"5m\")",
+      "alias(collectd.graph-3_gcplot_com.load.load.midterm,\"10m\")",
+      "alias(collectd.graph-3_gcplot_com.load.load.longterm,\"15m\")"
     ],
     "title": "Graphite Load",
     "height": "492",
@@ -108,8 +108,8 @@
   {
     "lineMode": "connected",
     "target": [
-      "alias(collectd.graphite_gcplot_com.interface-eth0.if_packets.rx,\"Receive\")",
-      "alias(collectd.graphite_gcplot_com.interface-eth0.if_packets.tx,\"Transmit\")"
+      "alias(collectd.graph-3_gcplot_com.interface-eth0.if_packets.rx,\"Receive\")",
+      "alias(collectd.graph-3_gcplot_com.interface-eth0.if_packets.tx,\"Transmit\")"
     ],
     "title": "Graphite eth0",
     "height": "492",
