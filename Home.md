@@ -1,1 +1,2 @@
-In this wiki various information is gathered about GCPlot project.
+
+[GCPlot System Structure](https://github.com/GCPlot/gcplot/wiki/GCPlot-System-Structure)
